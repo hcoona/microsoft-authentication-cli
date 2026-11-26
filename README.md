@@ -1,32 +1,15 @@
-# AzureAuth Unofficial V2
+# AzureAuth Unofficial — Moved to `hcoona/three`
 
-> [!IMPORTANT]
-> **AzureAuth Unofficial V2** is an independent, unofficial, pre-release fork of
-> [Microsoft Authentication CLI](https://github.com/AzureAD/microsoft-authentication-cli).
-> It is not a Microsoft release and receives no Microsoft support or sponsorship. See
-> [Project Governance](docs/governance/project.md) for the canonical identity, support,
-> and release posture.
+> **Unofficial & Independent Notice**: `azureauth-unofficial` is an independent, unofficial implementation authored by `@hcoona`. It is not affiliated with, endorsed by, or supported by Microsoft.
 
-## Documentation
+This standalone repository has been **archived**. Active development, documentation, issue tracking, and release engineering for **AzureAuth Unofficial (`main-v2`)** have moved into the [`hcoona/three`](https://github.com/hcoona/three) monorepo:
 
-Start with:
+- **Source & Project Documentation**: [`src/public/app/azureauth-unofficial/`](https://github.com/hcoona/three/tree/main/src/public/app/azureauth-unofficial)
+- **Scenario & Result-Validation Suites**: [`tests/public/app/azureauth-unofficial/`](https://github.com/hcoona/three/tree/main/tests/public/app/azureauth-unofficial)
+- **Consolidation Pull Request**: [`hcoona/three#1909`](https://github.com/hcoona/three/pull/1909)
+- **Issue Tracker**: [`hcoona/three/issues`](https://github.com/hcoona/three/issues) (open items migrated to `#1928`–`#1932`)
 
-- [Product purpose and boundary](docs/product/vision.md)
-- [User goals and primary journey](docs/product/user-stories.md)
-- [Current authorized work](docs/delivery-wave.md)
-- [Project record index](docs/README.md)
-- [Human contribution workflow](CONTRIBUTING.md)
-- [Security reporting](SECURITY.md)
+## Historical Provenance
 
-## Windows Portable Package
-
-The Windows x64 command is `azureauth-unofficial`, built as an unsigned portable zip
-that you extract into a directory of your choice. Unsupported `0.1.0-alpha` prereleases
-may be published on this repository's GitHub Releases page after a release review. The
-[package README](packaging/windows/README.md) covers installation, use from Windows and
-WSL, the bundled Visual Studio compatibility Profile and its limits, and removal.
-
-## Upstream and License
-
-See [`UPSTREAM.md`](UPSTREAM.md) for the canonical upstream relationship and import
-policy. The source is available under the [MIT License](LICENSE.txt).
+- Final pre-consolidation snapshot on `main-v2`: [`f509276cad32c49b5764af906e8374f3f9b182ae`](https://github.com/hcoona/microsoft-authentication-cli/tree/f509276cad32c49b5764af906e8374f3f9b182ae) (standalone prerelease tag [`v0.1.0-alpha.37`](https://github.com/hcoona/microsoft-authentication-cli/releases/tag/v0.1.0-alpha.37)).
+- Full pre-consolidation Git commit history remains browsable in the ancestry of `main-v2`.
